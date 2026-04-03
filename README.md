@@ -41,7 +41,7 @@ src/
    ```env
    PORT=5000
    MONGODB_URI=mongodb://localhost:27017/finance_manager
-   JWT_SECRET=super_secret_jwt_key_for_development
+   JWT_SECRET=your_secret_key
    JWT_EXPIRES_IN=7d
    NODE_ENV=development
    ```
